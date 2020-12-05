@@ -1,1 +1,1 @@
-Welcome to the o1c wiki!
+O(1) Cryptography is a Java library for making it easy to use and hard to misuse cryptography algorithms. This library abstracts the [underlying cryptographic primitives](References) of modern cryptographic algorithms so that developers can safely and easily add cryptographic security features without having to worry about common pitfalls and vulnerabilities in practical cryptographic applications.
