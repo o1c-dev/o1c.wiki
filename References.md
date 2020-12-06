@@ -4,6 +4,7 @@ O(1) Cryptography makes use of many academic concepts and standards. No novel cr
 
 * [Salsa20](https://cr.yp.to/snuffle/salsafamily-20071225.pdf), by D. J. Bernstein (2007); this cipher was subsequently updated by
 * [ChaCha20](https://cr.yp.to/chacha/chacha-20080128.pdf), by D. J. Bernstein (2008).
+* [XSalsa20](https://cr.yp.to/snuffle/xsalsa-20081128.pdf), by D. J. Bernstein (2008); this forms the basis for a later XChaCha20 variant.
 * [Poly1305](https://cr.yp.to/mac/poly1305-20050329.pdf), by D. J. Bernstein (2005); this authenticator was updated to use ChaCha20 in place of AES by
 * [RFC 7539](https://www.rfc-editor.org/info/rfc7539), by Y. Nir and A. Langley (2015); this initially standardized ChaCha20, Poly1305, and AEAD using ChaCha20-Poly1305. This RFC was obsoleted by
 * [RFC 8439](https://www.rfc-editor.org/info/rfc8439), by Y. Nir and A. Langley (2018).
