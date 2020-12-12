@@ -12,13 +12,13 @@ O(1) Cryptography makes use of many academic concepts and standards. No novel cr
 
 ## Asymmetric Algorithms
 
-* [Curve25519](https://cr.yp.to/ecdh/curve25519-20060209.pdf), by D. J. Bernstein (2006), provides a faster and safer choice of parameters for elliptic curve Diffie-Hellman 
+* [Curve25519](https://cr.yp.to/ecdh/curve25519-20060209.pdf), by D. J. Bernstein (2006), provides a faster and safer choice of parameters for elliptic curve Diffie-Hellman calculations.
 * [RFC 7748](https://www.rfc-editor.org/info/rfc7748), by A. Langley, M. Hamburg, and S. Turner.
-* [Group operations on Edwards curves](https://cr.yp.to/newelliptic/newelliptic-20070906.pdf), by D. J. Bernstein and T. Lange (2007), shows how Edwards curves can quickly calculated with provided group operation algorithms.
-* [Inverted Edwards co-ordinates](https://cr.yp.to/newelliptic/inverted-20071009.pdf), by D. J. Bernstein and T. Lange (2007), inverts the values in the Edwards curve points which allows for even faster grou
+* [Group operations on Edwards curves](https://cr.yp.to/newelliptic/newelliptic-20070906.pdf), by D. J. Bernstein and T. Lange (2007), shows how Edwards curves can be quickly calculated with the provided group operations.
+* [Inverted Edwards co-ordinates](https://cr.yp.to/newelliptic/inverted-20071009.pdf), by D. J. Bernstein and T. Lange (2007), inverts the values in the Edwards curve points which allows for even faster group operations.
 * [Twisted Edwards curves](https://cr.yp.to/newelliptic/twisted-20080313.pdf), by D. J. Bernstein, P. Birkner, M. Joye, T. Lange, and C. Peters (2008), generalizes Edwards curves allowing for isogenies to and from Weierstrass curves.
 * [Signcryption](https://arxiv.org/ftp/arxiv/papers/1002/1002.3316.pdf), by M. Toorani and A. A. Beheshti (2009), describes an integrated elliptic curve encryption and signing operation.
-* [Ed25519](https://ed25519.cr.yp.to/ed25519-20110926.pdf), by D. J. Bernstein, N. Duif, T. Lange, P. Schwabe, and B. Yang (2011), introduces EdDSA, a variation of ECDSA that uses twisted Edwards curves instead of Weierstrass curves.
+* [Ed25519](https://ed25519.cr.yp.to/ed25519-20110926.pdf), by D. J. Bernstein, N. Duif, T. Lange, P. Schwabe, and B. Yang (2011), introduces EdDSA, a variation of ECDSA that uses twisted Edwards curves instead of Weierstrass curves for increased performance and easier safe implementations.
 * [Elligator](https://elligator.cr.yp.to/elligator-20130828.pdf), by D. J. Bernstein, M. Hamburg, A. Krasnova, and T. Lange (2013), provides an algorithm to encode and decode elliptic curve points into binary strings that are indistinguishable from uniform random strings, both simplifying key generation and increasing resistance to censorship.
 * [EdDSA](https://ed25519.cr.yp.to/eddsa-20150704.pdf), By D. J. Bernstein, S. Josefsson, T. Lange, P. Schwabe, and B. Yang (2015), generalizes the EdDSA algorithm introduced in Ed25519 to support arbitrary finite fields of order _q_ where _q_ is odd.
 * [Decaf](https://eprint.iacr.org/2015/673.pdf), by M. Hamburg (2015), provides a unified point compression format for Edwards, twisted Edwards, and Weierstrass curves, which divides the curve's cofactor by 4, thus allowing cofactor-4 curves to be used for prime-order groups (e.g., in elliptic curve Diffie-Hellman).
