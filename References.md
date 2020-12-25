@@ -38,6 +38,7 @@ This library does not encourage use of globally standardized algorithms like AES
 
 There are numerous libraries with similar goals that inspired this library. These libraries typically have different support goals in that they use less safe algorithms (as critiqued in the previous section), support several programming languages, offer too many algorithm choices, or rely on native code bindings (not that ideal in the Java ecosystem). However, if you need a consistent polyglot cryptography framework with similar API usability goals, the following projects are fairly well established in that space.
 
-* [libsodium](https://github.com/jedisct1/libsodium) 
-* [Themis](https://github.com/cossacklabs/themis)
-* [Tink](https://github.com/google/tink)
+* [libsodium](https://github.com/jedisct1/libsodium) - C library supporting many of these algorithms along with facade APIs for simpler usage
+* [libhydrogen](https://github.com/jedisct1/libhydrogen) - C library similar to libsodium but built using Gimli and Ed25519 primitives for minimal footprint
+* [Themis](https://github.com/cossacklabs/themis) - polyglot library primarily concerned with high level facades (see also its C library, soter, for lower level primitives)
+* [Tink](https://github.com/google/tink) - polyglot library with facades for cryptographic primitives along with some nice integrations with common key managers (particularly cloud-based ones)
