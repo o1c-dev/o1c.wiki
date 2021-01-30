@@ -9,6 +9,7 @@ O(1) Cryptography makes use of many academic concepts and standards. No novel cr
 * [RFC 7539](https://www.rfc-editor.org/info/rfc7539), by Y. Nir and A. Langley (2015); this initially standardized ChaCha20, Poly1305, and AEAD using ChaCha20-Poly1305. This RFC was obsoleted by
 * [RFC 8439](https://www.rfc-editor.org/info/rfc8439), by Y. Nir and A. Langley (2018).
 * [Argon2](https://github.com/P-H-C/phc-winner-argon2/blob/master/argon2-specs.pdf), by A. Biryukov, D. Dinu, and D. Khovratovich (2017), describes a memory-hard algorithm for password hashing which can also be used for password-based key derivation.
+* [BLAKE3](https://github.com/BLAKE3-team/BLAKE3-specs/blob/master/blake3.pdf), by J. O'Connor, J.P. Aumasson, S. Neves, and Z. Wilcox-O'Hearn (2020).
 
 ## Asymmetric Algorithms
 
