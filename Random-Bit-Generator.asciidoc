@@ -3,6 +3,7 @@ These random data come from two classes of random bit generators (RBGs): non-det
 Non-deterministic RBGs typically incorporate hardware components that use measurements of the physical environment.
 Deterministic random bit generators, or DRBGs, on the other hand, produce a deterministic output given the same seed.
 DRBGs typically use either a hash or cipher function on top of non-deterministic entropy gathering to seed itself.
+For further implementation details, see https://musigma.blog/2021/01/30/drbg.html[this blog post].
 
 == Deterministic Random Bit Generator
 
